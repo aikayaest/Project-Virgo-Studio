@@ -131,7 +131,7 @@ Automatic signed in-app updates keep Virgo Studio current without touching your 
 
 ## For Developers & AI Agents
 
-> Technical reference for contributors, CLI automation, and AI agent integration. See **[AGENTS.md](AGENTS.md)** for the full agent playbook and **[SETUP.md](SETUP.md)** for detailed build flags and troubleshooting.
+> Technical reference for contributors, CLI automation, and AI agent integration. See **[ARCHITECTURE.md](ARCHITECTURE.md)** for the full system & crate map, **[AGENTS.md](AGENTS.md)** for the agent playbook, and **[SETUP.md](SETUP.md)** for detailed build flags.
 
 ### Architecture Overview
 Virgo Studio v2 is a **100% MIT**, **14-crate Rust workspace** (`unsafe_code = "forbid"`) paired with a **Tauri v2** native desktop shell and **React 19 / TypeScript** UI:

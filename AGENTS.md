@@ -16,6 +16,7 @@ This handbook gives any AI agent (**Antigravity, Claude Code, Codex, Cursor**, e
   4. **Visualizer Studio:** Resizable NLE music video studio with pure-GLSL HiDPI shader scenes, 64-band audio physics, 26+ fonts + custom font import, 12 word/whole-line kinetic lyric engines, live Tap-to-Sync, Beat Timeline, custom sandboxed scenes, and MP4 export.
 
 ### Workspace Crate Map (14 Crates)
+*(For full data flow, module paths, RT-safety invariants, and a "where to edit what" cheat sheet, see **[ARCHITECTURE.md](ARCHITECTURE.md)**.)*
 - `crates/virgo-model` — Schema v2 `ProjectState`, Tempo/Meter Maps, Take Lanes, Compound Clips, `PluginSlot`, presets, music theory
 - `crates/virgo-project` — Split-folder `MySong.virgo/` atomic I/O, SHA-256 blobs, SQLite WAL history, `problems.txt`, live watcher
 - `crates/virgo-session` — 61-command Unified Command Engine, atomic transactions, permissions, Markdown Vault, confined asset loader

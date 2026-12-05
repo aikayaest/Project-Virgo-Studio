@@ -40,7 +40,7 @@ cd Project-Virgo-Studio
 powershell -ExecutionPolicy Bypass -File .\setup.ps1 -NoLaunch -SkipVoicebank -SkipOrchestra
 ```
 
-For fast frontend iteration, run `npm.cmd run dev:vite`, or build the full desktop app with `npm.cmd run build`. See [SETUP.md](SETUP.md) for all flags and [AGENTS.md](AGENTS.md) for the full 14-crate workspace map.
+For fast frontend iteration, run `npm.cmd run dev:vite`, or build the full desktop app with `npm.cmd run build`. See [ARCHITECTURE.md](ARCHITECTURE.md) for the full system & module map, [SETUP.md](SETUP.md) for all flags, and [AGENTS.md](AGENTS.md) for MCP/agent workflows.
 
 ### Pull Request Workflow
 1. **Fork** the repository and create a descriptive branch from `main` (e.g., `fix/piano-roll-snap` or `feat/visualizer-crt-scene`).
