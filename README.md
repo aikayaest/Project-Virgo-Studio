@@ -178,6 +178,17 @@ Optional setup flags: `-SkipVoicebank`, `-SkipOrchestra`, `-NoLaunch`, `-Registe
 
 ---
 
+## Contributing & Community Testing
+
+Virgo Studio is currently built and tested primarily by a single developer — **testers, musicians, and contributors are warmly welcome!**
+
+- **Help Test the Alpha (No Coding Needed):** Download the latest release, try making a beat, loading your 64-bit CLAP/VST3 plugins, or exporting a lyric video, and open a **[GitHub Issue](https://github.com/aikayaest/Project-Virgo-Studio/issues)** for any bugs or UX friction you hit *(use **Settings → Diagnostics & Logs** for a 1-click sanitized Bug Report Bundle)*.
+- **Open a Pull Request:** Bug fixes, plugin compatibility improvements, UI/UX polish, Visualizer shader scenes, presets, and documentation PRs are all welcome.
+
+See **[CONTRIBUTING.md](CONTRIBUTING.md)** for the local dev setup, verification commands, and PR guidelines.
+
+---
+
 ## License & Credits
 
 - **Virgo Studio:** [MIT License](LICENSE) — 100% clean-room Rust + TypeScript (see [NOTICE](NOTICE) for optional starter asset licenses).
